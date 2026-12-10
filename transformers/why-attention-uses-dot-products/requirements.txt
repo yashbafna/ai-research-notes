@@ -1,0 +1,6 @@
+numpy>=2
+pytest>=8
+jupyter
+torch>=2.0
+matplotlib>=3.8
+
